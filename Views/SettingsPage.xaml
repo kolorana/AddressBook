@@ -1,0 +1,18 @@
+﻿<Page x:Class="AddressBook.Views.SettingsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Настройки">
+
+    <Grid>
+        <StackPanel Margin="20">
+            <TextBlock Text="Настройки приложения" 
+                       FontSize="18" 
+                       FontWeight="Bold" 
+                       Margin="0,0,0,20"/>
+
+            <TextBlock Text="Эта страница доступна только администраторам" 
+                       FontSize="14" 
+                       Foreground="Gray"/>
+        </StackPanel>
+    </Grid>
+</Page>
